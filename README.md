@@ -10,6 +10,9 @@
 </p>
 
 <p align="center">
+  <a href="https://hkduy.id.vn">
+    <img src="https://img.shields.io/badge/Website-hkduy.id.vn-bdf532?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website"/>
+  </a>
   <a href="mailto:hokhanhduy324@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
@@ -32,7 +35,8 @@
 - 🧠 **AI Engineer Intern** at **NewAI Vietnam**
 - 🔬 Working on **RAG systems, Multimodal Retrieval & Agentic AI**
 - 🏆 Multiple **Top 2** achievements in AI competitions
-- 📝 Published research at **ACM Multimedia 2025** & **SOICT 2025**
+- 📝 Published research at **ACM Multimedia 2025** & **SOICT 2025** (first author)
+- 🌐 Portfolio: **[hkduy.id.vn](https://hkduy.id.vn)**
 
 <br clear="right"/>
 
@@ -44,6 +48,7 @@
   <img src="https://img.shields.io/badge/VNPT%20AI%202025-Top%202-gold?style=for-the-badge" alt="VNPT AI"/>
   <img src="https://img.shields.io/badge/ACM%20MM%20ENTRep-Top%202%20%26%205-gold?style=for-the-badge" alt="ACM MM"/>
   <img src="https://img.shields.io/badge/AI%20Challenge%202025-Finalist-blue?style=for-the-badge" alt="AI Challenge"/>
+  <img src="https://img.shields.io/badge/Grab%20%C3%97%20UNDP%20Hackathon-Finalist-blue?style=for-the-badge" alt="Grab x UNDP"/>
 </p>
 
 ---
@@ -94,7 +99,7 @@
     <td width="50%">
       <h3 align="center">📊 Benchmark RAG — Vietnamese</h3>
       <p align="center">
-        <a href="https://github.com/yourname/agentic-rag">
+        <a href="https://github.com/voicon324/Benchmark-RAG">
           <img src="https://img.shields.io/badge/View_Code-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
         </a>
       </p>
@@ -140,16 +145,21 @@
 
 ---
 
-## � Awards
+## 🏅 Awards
 
 | Year | Award | Achievement |
 |:----:|-------|-------------|
-| 🏆 2025 | **VNPT AI Hackathon – Age of AInicorns** | 🥈 Top 2 (Track 2: The Builder) |
-| � 2025 | **ACM MM ENTRep Challenge** | 🥈 Top 2 (Track 3) · Top 5 (Track 2) |
-| 🏆 2025 | **AI Challenge 2025** | 🏅 Consolation Prize |
+| 🏆 2025 | **VNPT AI Hackathon – Age of AInicorns** | 🥈 1st Runner-up (Track 2: The Builder) |
+| 📄 2025 | **SOICT 2025 – Lucifer-TRACE** | First-author paper, presented |
+| 🏆 2025 | **ACM MM ENTRep Challenge** | 🥈 Top 2 (Track 3) · Top 5 (Track 2) |
+| 🏆 2025 | **AI Challenge HCMC 2025** | 🏅 Consolation Prize (Group A) |
+| 🔬 2026 | **University of Science, VNU-HCM** | Excellence in Scientific Research |
+| 🚀 2026 | **Grab × UNDP Grab the Future Hackathon** | 36h on-site finalist |
+| ⚔️ 2026 | **Thực chiến AI** | Final round, Top 100 of 1000+ teams |
+| 🎓 2025 | **Agentic AI Summer School, HUST** | Selected: 1 of 50 from 20+ universities |
 | 🎖️ 2024 | **AI Challenge 2024** | 🏅 Consolation Prize |
 | 📊 2023 | **Datathon 2023** | Top 24 |
-| 🥇 2020-21 | **Provincial Informatics Olympiad** | 🥇 First Prize |
+| 🥇 2020-21 | **Provincial Informatics Olympiad** | 🥇 First Prize ×2 |
 
 ---
 
