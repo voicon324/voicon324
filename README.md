@@ -30,7 +30,7 @@
 
 <img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
-- 🎓 Final-year **Computer Science** at **University of Science – VNUHCM**
+- 🎓 **B.Sc. Computer Science**, **University of Science – VNUHCM** (2022–2026)
 - 📊 GPA: **3.665/4.00**
 - 🧠 **AI Engineer Intern** at **NewAI Vietnam**
 - 🔬 Working on **RAG systems, Multimodal Retrieval & Agentic AI**
